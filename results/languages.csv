@@ -1,0 +1,4 @@
+language_bucket,n_all,avg_rating_all,n_rated,avg_rating_rated
+10-30 languages,1406,4.131,1381,4.205
+>30 languages,171,3.778,158,4.089
+<10 languages,5620,3.368,4729,4.003

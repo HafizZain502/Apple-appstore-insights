@@ -1,0 +1,4 @@
+description_length_bucket,n_all,avg_rating_all,n_rated,avg_rating_rated,share_unrated
+Long (>1000),4599,3.856,4319,4.106,0.061
+Medium (500-1000),1527,3.233,1253,3.94,0.179
+Short (<500 chars),1071,2.534,696,3.899,0.35
